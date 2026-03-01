@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Experience — Tracey Osei Kwarteng</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .exp-list { display: flex; flex-direction: column; }
+    .exp-item {
+      display: grid; grid-template-columns: 180px 1fr;
+      gap: 2.5rem; padding: 3rem 0; border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .exp-item::before {
+      content: ''; position: absolute;
+      left: 176px; top: 0; bottom: 0;
+      width: 1px; background: var(--border);
+    }
+    .exp-date {
+      font-family: var(--mono); font-size: 0.68rem;
+      color: var(--text-dim); letter-spacing: 0.08em; padding-top: 0.4rem;
+    }
+    .exp-role {
+      font-family: var(--serif); font-size: 1.3rem;
+      color: var(--cream); font-weight: 500; margin-bottom: 0.2rem;
+    }
+    .exp-org {
+      font-family: var(--mono); font-size: 0.7rem;
+      color: var(--gold); letter-spacing: 0.1em; margin-bottom: 1rem;
+    }
+    .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.6rem; }
+    .exp-bullets li {
+      font-size: 0.88rem; color: var(--text);
+      padding-left: 1.2rem; position: relative; line-height: 1.75;
+    }
+    .exp-bullets li::before {
+      content: '—'; position: absolute; left: 0;
+      color: var(--gold); font-size: 0.7rem; top: 0.2rem;
+    }
+    @media (max-width: 768px) {
+      .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
+      .exp-item::before { display: none; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">T. Kwarteng</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="courses.html">Courses</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="page-tag">03 — What I've Done</p>
+  <h1 class="page-title">Experi<span>ence</span></h1>
+</div>
+
+<div class="page-content">
+  <div class="exp-list">
+    <div class="exp-item">
+      <div class="exp-date">Aug 2025 — Present</div>
+      <div>
+        <div class="exp-role">Undergraduate Student Researcher</div>
+        <div class="exp-org">Dakota State University</div>
+        <ul class="exp-bullets">
+          <li>Architected and deployed scalable ML pipelines in Python to process and classify 50,000+ smart grid activity records, improving experimental throughput by 40%</li>
+          <li>Engineered feature extraction and preprocessing modules reducing data preparation time by 35%</li>
+          <li>Implemented and benchmarked SVM and QSVM classification models, achieving 89% detection accuracy and improving model consistency across test sets</li>
+          <li>Selected for competitive Student Research Initiative (SRI) grant funding to advance scalable ML-based smart grid attack detection systems</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-date">Aug 2024 — Present</div>
+      <div>
+        <div class="exp-role">Resident Assistant</div>
+        <div class="exp-org">Dakota State University</div>
+        <ul class="exp-bullets">
+          <li>Lead operations for residential community, supporting 40+ residents maintaining a policy-compliant environment</li>
+          <li>Coordinate 35+ organized programs, managing logistics, risk mitigation, and stakeholder communication</li>
+          <li>Resolve conflicts efficiently under time constraints, demonstrating leadership and systems-level problem solving</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-date">Sep 2025 — Present</div>
+      <div>
+        <div class="exp-role">Student Representative — AI Club</div>
+        <div class="exp-org">Dakota State University</div>
+        <ul class="exp-bullets">
+          <li>Serve as liaison between students and faculty to improve program engagement</li>
+          <li>Promote applied AI literacy through peer-led technical workshops and collaborative coding sessions</li>
+          <li>Support student engagement in research initiatives and technical competitions</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu">Email</a>
+    <a href="https://linkedin.com/in/tracey-kwarteng" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Tracey-Kwarteng" target="_blank">GitHub</a>
+  </div>
+  <p class="footer-copy">© 2026 Tracey Osei Kwarteng</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

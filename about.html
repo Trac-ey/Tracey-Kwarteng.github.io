@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>About — Tracey Osei Kwarteng</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .about-grid {
+      display: grid; grid-template-columns: 1.2fr 1fr;
+      gap: 5rem; align-items: start; margin-bottom: 4rem;
+    }
+    .about-text p { font-size: 0.95rem; color: var(--text); margin-bottom: 1.2rem; line-height: 1.9; }
+    .about-text p strong { color: var(--gold); font-weight: 500; }
+    .detail-row {
+      display: flex; gap: 1rem;
+      padding: 0.9rem 0; border-bottom: 1px solid var(--border);
+    }
+    .detail-key {
+      font-family: var(--mono); font-size: 0.67rem;
+      color: var(--text-dim); letter-spacing: 0.1em;
+      text-transform: uppercase; min-width: 90px; padding-top: 0.1rem;
+    }
+    .detail-val { font-size: 0.88rem; color: var(--text); }
+    .profile-img {
+      width: 100%; max-width: 280px;
+      border-radius: 4px; border: 1px solid var(--border);
+      display: block; margin-bottom: 1.5rem;
+      background: var(--navy-light);
+      aspect-ratio: 3/4; object-fit: cover;
+    }
+    .img-placeholder {
+      width: 100%; max-width: 280px; aspect-ratio: 3/4;
+      background: var(--navy-light); border: 1px solid var(--border);
+      border-radius: 4px; display: flex; align-items: center;
+      justify-content: center; margin-bottom: 1.5rem;
+    }
+    .img-placeholder span {
+      font-family: var(--mono); font-size: 0.7rem;
+      color: var(--text-dim); letter-spacing: 0.1em; text-align: center;
+    }
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">T. Kwarteng</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="courses.html">Courses</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="page-tag">01 — Who I Am</p>
+  <h1 class="page-title">About <span>Me</span></h1>
+</div>
+
+<div class="page-content">
+  <div class="about-grid">
+    <div class="about-text">
+      <p>I'm a junior Computer Science student at <strong>Dakota State University</strong>, specializing in <strong>AI/ML systems</strong> with a minor in Finance Technology. My work sits at the intersection of machine learning, systems design, and scalable software engineering.</p>
+      <p>Currently, I'm conducting undergraduate research building <strong>ML pipelines for smart grid cybersecurity</strong> — processing 50,000+ records to detect anomalies with 89% accuracy using SVM and QSVM models. I was selected for the competitive <strong>Student Research Initiative (SRI) grant</strong> to advance this work.</p>
+      <p>Outside of research, I serve as a <strong>Resident Assistant</strong>, leading operations for 40+ residents and organizing 35+ programs — sharpening my leadership, communication, and problem-solving skills alongside my technical work.</p>
+      <p>I'm passionate about <strong>distributed systems, cloud-native development</strong>, and writing production-quality code that makes a real impact. I'm actively looking for internship and research opportunities in AI/ML and software engineering.</p>
+      <div style="margin-top: 2rem;">
+        <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu" class="btn btn-gold">Get In Touch</a>
+      </div>
+    </div>
+    <div>
+      <div class="img-placeholder">
+        <span>Add your photo<br/>to images/profile.jpg</span>
+      </div>
+      <div class="detail-row"><span class="detail-key">Location</span><span class="detail-val">Madison, SD</span></div>
+      <div class="detail-row"><span class="detail-key">Degree</span><span class="detail-val">BS Computer Science (AI/ML)</span></div>
+      <div class="detail-row"><span class="detail-key">Minor</span><span class="detail-val">Finance Technology</span></div>
+      <div class="detail-row"><span class="detail-key">GPA</span><span class="detail-val">3.88</span></div>
+      <div class="detail-row"><span class="detail-key">Grad</span><span class="detail-val">May 2027</span></div>
+      <div class="detail-row"><span class="detail-key">Email</span><span class="detail-val">Tracey.Kwarteng@trojans.dsu.edu</span></div>
+      <div class="detail-row"><span class="detail-key">GitHub</span><span class="detail-val">Tracey-Kwarteng</span></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu">Email</a>
+    <a href="https://linkedin.com/in/tracey-kwarteng" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Tracey-Kwarteng" target="_blank">GitHub</a>
+  </div>
+  <p class="footer-copy">© 2026 Tracey Osei Kwarteng</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

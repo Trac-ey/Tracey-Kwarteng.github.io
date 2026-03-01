@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skills — Tracey Osei Kwarteng</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .skills-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+    .skill-card-title {
+      font-family: var(--mono); font-size: 0.68rem;
+      color: var(--gold); letter-spacing: 0.15em;
+      text-transform: uppercase; margin-bottom: 1.2rem;
+    }
+    .skill-bar-list { display: flex; flex-direction: column; gap: 0.8rem; }
+    .skill-bar-row { display: flex; flex-direction: column; gap: 0.3rem; }
+    .skill-bar-label {
+      font-size: 0.82rem; color: var(--text);
+      display: flex; justify-content: space-between;
+    }
+    .skill-bar-track {
+      height: 2px; background: rgba(255,255,255,0.07); border-radius: 2px; overflow: hidden;
+    }
+    .skill-bar-fill {
+      height: 100%; background: var(--gold); border-radius: 2px;
+      transition: width 1s ease;
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">T. Kwarteng</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="courses.html">Courses</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="page-tag">02 — What I Know</p>
+  <h1 class="page-title">Technical <span>Skills</span></h1>
+</div>
+
+<div class="page-content">
+  <div class="skills-grid">
+    <div class="card">
+      <div class="skill-card-title">Languages</div>
+      <div class="skill-bar-list">
+        <div class="skill-bar-row">
+          <div class="skill-bar-label"><span>Python</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill-bar-row">
+          <div class="skill-bar-label"><span>C++</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill-bar-row">
+          <div class="skill-bar-label"><span>C#</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill-bar-row">
+          <div class="skill-bar-label"><span>JavaScript</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:70%"></div></div>
+        </div>
+        <div class="skill-bar-row">
+          <div class="skill-bar-label"><span>MATLAB</span></div>
+          <div class="skill-bar-track"><div class="skill-bar-fill" style="width:60%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="skill-card-title">Machine Learning & Data</div>
+      <div class="tags" style="margin-bottom:1rem;">
+        <span class="tag">SVM</span>
+        <span class="tag">QSVM</span>
+        <span class="tag">Feature Engineering</span>
+        <span class="tag">Model Validation</span>
+        <span class="tag">NumPy</span>
+        <span class="tag">pandas</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="skill-card-title">CS Fundamentals</div>
+      <div class="tags">
+        <span class="tag-dim">Data Structures</span>
+        <span class="tag-dim">Algorithms</span>
+        <span class="tag-dim">OOP</span>
+        <span class="tag-dim">Systems Design</span>
+        <span class="tag-dim">Complexity Analysis</span>
+        <span class="tag-dim">Performance Optimization</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="skill-card-title">Engineering Tools</div>
+      <div class="tags">
+        <span class="tag-dim">Git</span>
+        <span class="tag-dim">Version Control</span>
+        <span class="tag-dim">Debugging</span>
+        <span class="tag-dim">FFT</span>
+        <span class="tag-dim">MATLAB</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu">Email</a>
+    <a href="https://linkedin.com/in/tracey-kwarteng" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Tracey-Kwarteng" target="_blank">GitHub</a>
+  </div>
+  <p class="footer-copy">© 2026 Tracey Osei Kwarteng</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

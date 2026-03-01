@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Projects — Tracey Osei Kwarteng</title>
+  <link rel="stylesheet" href="style.css"/>
+  <style>
+    .projects-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-top {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      margin-bottom: 0.8rem;
+    }
+    .project-name {
+      font-family: var(--serif); font-size: 1.25rem;
+      color: var(--cream); font-weight: 500;
+    }
+    .project-period {
+      font-family: var(--mono); font-size: 0.63rem;
+      color: var(--text-dim); letter-spacing: 0.08em;
+      white-space: nowrap; margin-left: 1rem; padding-top: 0.3rem;
+    }
+    .project-desc {
+      font-size: 0.87rem; color: var(--text);
+      line-height: 1.8; margin-bottom: 1.2rem;
+    }
+    .project-bullets {
+      list-style: none; margin-bottom: 1.2rem;
+      display: flex; flex-direction: column; gap: 0.4rem;
+    }
+    .project-bullets li {
+      font-size: 0.82rem; color: var(--text-dim);
+      padding-left: 1rem; position: relative; line-height: 1.6;
+    }
+    .project-bullets li::before {
+      content: '·'; position: absolute; left: 0;
+      color: var(--gold);
+    }
+    .project-links { display: flex; gap: 0.8rem; margin-top: auto; padding-top: 1rem; }
+    .project-link {
+      font-family: var(--mono); font-size: 0.65rem;
+      color: var(--text-dim); text-decoration: none;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.1rem; transition: color 0.3s, border-color 0.3s;
+    }
+    .project-link:hover { color: var(--gold); border-color: var(--gold); }
+    .card { display: flex; flex-direction: column; }
+  </style>
+</head>
+<body>
+<nav>
+  <a class="nav-logo" href="index.html">T. Kwarteng</a>
+  <ul class="nav-links">
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="courses.html">Courses</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <p class="page-tag">04 — What I've Built</p>
+  <h1 class="page-title">Pro<span>jects</span></h1>
+</div>
+
+<div class="page-content">
+  <div class="projects-grid">
+
+    <div class="card">
+      <div class="project-top">
+        <div class="project-name">Real-Time Pitch Detection</div>
+        <div class="project-period">Aug '25 – Jan '26</div>
+      </div>
+      <p class="project-desc">A real-time signal-processing pipeline using Fast Fourier Transform (FFT) to detect and visualize audio pitch in real time.</p>
+      <ul class="project-bullets">
+        <li>Reduced processing latency by ~30% through algorithmic optimization</li>
+        <li>Built modular architecture enabling extensibility</li>
+        <li>Developed interactive visualization interface for real-time output</li>
+      </ul>
+      <div class="tags" style="margin-bottom:1rem;">
+        <span class="tag">C++</span><span class="tag">JavaScript</span>
+        <span class="tag">CSS</span><span class="tag">FFT</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Tracey-Kwarteng" class="project-link" target="_blank">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="project-top">
+        <div class="project-name">Maze Game</div>
+        <div class="project-period">Fall 2024</div>
+      </div>
+      <p class="project-desc">Console-based maze game with procedurally generated mazes and a BFS-powered hint system.</p>
+      <ul class="project-bullets">
+        <li>Randomized DFS for unique maze generation every game</li>
+        <li>BFS pathfinding for real-time hint system</li>
+        <li>Stack-based backtrack detection and point system</li>
+      </ul>
+      <div class="tags" style="margin-bottom:1rem;">
+        <span class="tag">C++</span><span class="tag">DFS</span>
+        <span class="tag">BFS</span><span class="tag">Stack / Queue</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Tracey-Kwarteng/algorithms-and-games" class="project-link" target="_blank">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="project-top">
+        <div class="project-name">Dorm Room Assignment System</div>
+        <div class="project-period">Aug – Dec '24</div>
+      </div>
+      <p class="project-desc">Modular room assignment system using OOP principles and layered architecture for managing residential occupancy.</p>
+      <ul class="project-bullets">
+        <li>Resident onboarding and assignment optimization logic</li>
+        <li>Encapsulation and separation of concerns for maintainability</li>
+        <li>Occupancy tracking features</li>
+      </ul>
+      <div class="tags" style="margin-bottom:1rem;">
+        <span class="tag">C#</span><span class="tag">OOP</span>
+        <span class="tag">Systems Design</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Tracey-Kwarteng" class="project-link" target="_blank">GitHub →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="project-top">
+        <div class="project-name">Graph Algorithms</div>
+        <div class="project-period">Fall 2024</div>
+      </div>
+      <p class="project-desc">Implementations of core graph algorithms including MST construction and shortest path finding.</p>
+      <ul class="project-bullets">
+        <li>Adjacency list and matrix graph representations</li>
+        <li>Dijkstra's algorithm for shortest path</li>
+        <li>Prim's and Kruskal's for minimum spanning trees</li>
+      </ul>
+      <div class="tags" style="margin-bottom:1rem;">
+        <span class="tag">C++</span><span class="tag">Dijkstra's</span>
+        <span class="tag">Prim's</span><span class="tag">Kruskal's</span>
+      </div>
+      <div class="project-links">
+        <a href="https://github.com/Tracey-Kwarteng/algorithms-and-games" class="project-link" target="_blank">GitHub →</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="footer-links">
+    <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu">Email</a>
+    <a href="https://linkedin.com/in/tracey-kwarteng" target="_blank">LinkedIn</a>
+    <a href="https://github.com/Tracey-Kwarteng" target="_blank">GitHub</a>
+  </div>
+  <p class="footer-copy">© 2026 Tracey Osei Kwarteng</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

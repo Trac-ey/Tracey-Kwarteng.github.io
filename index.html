@@ -1,78 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tracey Osei Kwarteng</title>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Mono:wght@300;400;500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --navy: #0a0f1e;
-      --navy-mid: #111827;
-      --navy-light: #1e2a3a;
-      --gold: #c9a84c;
-      --gold-light: #e2c27d;
-      --cream: #f5f0e8;
-      --text: #d4cfc7;
-      --text-dim: #7a8394;
-      --border: rgba(201,168,76,0.18);
-      --mono: 'DM Mono', monospace;
-      --serif: 'Cormorant Garamond', serif;
-      --sans: 'Outfit', sans-serif;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--navy);
-      color: var(--text);
-      font-family: var(--sans);
-      font-weight: 300;
-      line-height: 1.7;
-      overflow-x: hidden;
-    }
-
-    /* NAV */
-    nav {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
-      display: flex; justify-content: space-between; align-items: center;
-      padding: 1.2rem 4rem;
-      background: rgba(10,15,30,0.85);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-    .nav-logo {
-      font-family: var(--serif);
-      font-size: 1.3rem;
-      font-weight: 500;
-      color: var(--gold);
-      letter-spacing: 0.05em;
-    }
-    .nav-links { display: flex; gap: 2.5rem; list-style: none; }
-    .nav-links a {
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      color: var(--text-dim);
-      text-decoration: none;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      transition: color 0.3s;
-    }
-    .nav-links a:hover { color: var(--gold); }
-
-    /* HERO */
     .hero {
       min-height: 100vh;
       display: flex; align-items: center;
       padding: 8rem 4rem 4rem;
-      position: relative;
-      overflow: hidden;
+      position: relative; overflow: hidden;
     }
     .hero::before {
       content: '';
-      position: absolute; top: -30%; right: -10%;
+      position: absolute; top: -20%; right: -10%;
       width: 700px; height: 700px;
       background: radial-gradient(circle, rgba(201,168,76,0.07) 0%, transparent 70%);
       pointer-events: none;
@@ -83,645 +25,148 @@
       height: 1px;
       background: linear-gradient(90deg, transparent, var(--gold), transparent);
     }
-    .hero-inner { max-width: 1100px; margin: 0 auto; width: 100%; }
     .hero-tag {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--gold);
-      letter-spacing: 0.2em;
-      text-transform: uppercase;
+      font-family: var(--mono); font-size: 0.72rem;
+      color: var(--gold); letter-spacing: 0.2em; text-transform: uppercase;
       margin-bottom: 1.5rem;
-      opacity: 0;
-      animation: fadeUp 0.8s 0.2s forwards;
+      opacity: 0; animation: fadeUp 0.8s 0.2s forwards;
     }
     .hero-name {
       font-family: var(--serif);
       font-size: clamp(3.5rem, 7vw, 6.5rem);
-      font-weight: 300;
-      line-height: 1.05;
-      color: var(--cream);
+      font-weight: 300; line-height: 1.05; color: var(--cream);
       margin-bottom: 0.3rem;
-      opacity: 0;
-      animation: fadeUp 0.8s 0.4s forwards;
+      opacity: 0; animation: fadeUp 0.8s 0.4s forwards;
     }
     .hero-name span { color: var(--gold); font-weight: 500; }
-    .hero-title {
+    .hero-subtitle {
       font-family: var(--serif);
-      font-size: clamp(1.2rem, 2.5vw, 1.8rem);
-      font-weight: 300;
-      color: var(--text-dim);
+      font-size: clamp(1.1rem, 2vw, 1.6rem);
+      font-weight: 300; color: var(--text-dim);
       margin-bottom: 2rem;
-      opacity: 0;
-      animation: fadeUp 0.8s 0.6s forwards;
+      opacity: 0; animation: fadeUp 0.8s 0.6s forwards;
     }
     .hero-desc {
-      max-width: 580px;
-      font-size: 0.95rem;
-      color: var(--text);
-      line-height: 1.8;
-      margin-bottom: 2.5rem;
-      opacity: 0;
-      animation: fadeUp 0.8s 0.8s forwards;
+      max-width: 560px; font-size: 0.93rem;
+      color: var(--text); line-height: 1.85; margin-bottom: 2.5rem;
+      opacity: 0; animation: fadeUp 0.8s 0.8s forwards;
     }
     .hero-cta {
       display: flex; gap: 1rem; flex-wrap: wrap;
-      opacity: 0;
-      animation: fadeUp 0.8s 1s forwards;
+      opacity: 0; animation: fadeUp 0.8s 1s forwards;
     }
-    .btn {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      padding: 0.85rem 2rem;
-      text-decoration: none;
-      border-radius: 2px;
-      transition: all 0.3s;
-      cursor: pointer;
-    }
-    .btn-gold {
-      background: var(--gold);
-      color: var(--navy);
-      font-weight: 500;
-    }
-    .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); }
-    .btn-outline {
-      border: 1px solid var(--border);
-      color: var(--text-dim);
-    }
-    .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
-
     .hero-stats {
-      position: absolute; right: 4rem; bottom: 4rem;
-      display: flex; flex-direction: column; gap: 1.5rem;
-      opacity: 0;
-      animation: fadeIn 1s 1.2s forwards;
+      position: absolute; right: 4rem; bottom: 5rem;
+      display: flex; flex-direction: column; gap: 2rem; text-align: right;
+      opacity: 0; animation: fadeIn 1s 1.2s forwards;
     }
-    .stat { text-align: right; }
     .stat-num {
-      font-family: var(--serif);
-      font-size: 2rem;
-      font-weight: 500;
-      color: var(--gold);
-      line-height: 1;
+      font-family: var(--serif); font-size: 2.2rem;
+      font-weight: 500; color: var(--gold); line-height: 1;
     }
     .stat-label {
-      font-family: var(--mono);
-      font-size: 0.65rem;
-      color: var(--text-dim);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
+      font-family: var(--mono); font-size: 0.62rem;
+      color: var(--text-dim); letter-spacing: 0.1em; text-transform: uppercase;
     }
-
-    /* SECTIONS */
-    section { padding: 6rem 4rem; }
-    .section-inner { max-width: 1100px; margin: 0 auto; }
-    .section-header {
-      display: flex; align-items: center; gap: 1.5rem;
-      margin-bottom: 3.5rem;
+    .nav-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1rem; padding: 5rem 4rem; max-width: 1100px; margin: 0 auto;
     }
-    .section-num {
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      color: var(--gold);
-      letter-spacing: 0.15em;
-    }
-    .section-title {
-      font-family: var(--serif);
-      font-size: clamp(1.8rem, 3vw, 2.5rem);
-      font-weight: 400;
-      color: var(--cream);
-    }
-    .section-line {
-      flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-
-    /* ABOUT */
-    #about { background: var(--navy-mid); }
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      gap: 5rem;
-      align-items: start;
-    }
-    .about-text p {
-      font-size: 0.95rem;
-      color: var(--text);
-      margin-bottom: 1.2rem;
-      line-height: 1.9;
-    }
-    .about-text p strong { color: var(--gold); font-weight: 500; }
-    .about-details { display: flex; flex-direction: column; gap: 1rem; }
-    .detail-row {
-      display: flex; gap: 1rem;
-      padding: 0.8rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .detail-key {
-      font-family: var(--mono);
-      font-size: 0.68rem;
-      color: var(--text-dim);
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      min-width: 90px;
-      padding-top: 0.1rem;
-    }
-    .detail-val {
-      font-size: 0.88rem;
-      color: var(--text);
-    }
-
-    /* SKILLS */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-      gap: 1.5rem;
-    }
-    .skill-card {
-      background: var(--navy-light);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 1.8rem;
+    .nav-card {
+      background: var(--navy-light); border: 1px solid var(--border);
+      border-radius: 4px; padding: 2rem;
+      text-decoration: none; color: inherit;
       transition: border-color 0.3s, transform 0.3s;
+      display: block;
     }
-    .skill-card:hover { border-color: var(--gold); transform: translateY(-3px); }
-    .skill-card-title {
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      color: var(--gold);
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      margin-bottom: 1rem;
+    .nav-card:hover { border-color: var(--gold); transform: translateY(-4px); }
+    .nav-card-num {
+      font-family: var(--mono); font-size: 0.65rem;
+      color: var(--gold); letter-spacing: 0.15em; margin-bottom: 0.8rem;
     }
-    .skill-tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .skill-tag {
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      color: var(--text-dim);
-      background: rgba(201,168,76,0.07);
-      border: 1px solid var(--border);
-      border-radius: 2px;
-      padding: 0.3rem 0.7rem;
+    .nav-card-title {
+      font-family: var(--serif); font-size: 1.3rem;
+      color: var(--cream); font-weight: 400;
     }
-
-    /* EXPERIENCE */
-    #experience { background: var(--navy-mid); }
-    .exp-list { display: flex; flex-direction: column; gap: 0; }
-    .exp-item {
-      display: grid;
-      grid-template-columns: 200px 1fr;
-      gap: 2rem;
-      padding: 2.5rem 0;
-      border-bottom: 1px solid var(--border);
-      position: relative;
+    .nav-card-desc {
+      font-size: 0.82rem; color: var(--text-dim);
+      margin-top: 0.4rem; line-height: 1.6;
     }
-    .exp-item::before {
-      content: '';
-      position: absolute; left: 195px; top: 0; bottom: 0;
-      width: 1px;
-      background: var(--border);
-    }
-    .exp-date {
-      font-family: var(--mono);
-      font-size: 0.7rem;
-      color: var(--text-dim);
-      letter-spacing: 0.08em;
-      padding-top: 0.3rem;
-    }
-    .exp-role {
-      font-family: var(--serif);
-      font-size: 1.2rem;
-      color: var(--cream);
-      font-weight: 500;
-      margin-bottom: 0.2rem;
-    }
-    .exp-org {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--gold);
-      letter-spacing: 0.1em;
-      margin-bottom: 0.8rem;
-    }
-    .exp-bullets { list-style: none; display: flex; flex-direction: column; gap: 0.5rem; }
-    .exp-bullets li {
-      font-size: 0.88rem;
-      color: var(--text);
-      padding-left: 1rem;
-      position: relative;
-      line-height: 1.7;
-    }
-    .exp-bullets li::before {
-      content: '—';
-      position: absolute; left: 0;
-      color: var(--gold);
-      font-size: 0.7rem;
-    }
-
-    /* PROJECTS */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 1.5rem;
-    }
-    .project-card {
-      background: var(--navy-light);
-      border: 1px solid var(--border);
-      border-radius: 4px;
-      padding: 2rem;
-      transition: border-color 0.3s, transform 0.3s;
-      display: flex; flex-direction: column;
-    }
-    .project-card:hover { border-color: var(--gold); transform: translateY(-4px); }
-    .project-top {
-      display: flex; justify-content: space-between; align-items: flex-start;
-      margin-bottom: 1rem;
-    }
-    .project-name {
-      font-family: var(--serif);
-      font-size: 1.2rem;
-      color: var(--cream);
-      font-weight: 500;
-    }
-    .project-period {
-      font-family: var(--mono);
-      font-size: 0.65rem;
-      color: var(--text-dim);
-      letter-spacing: 0.08em;
-      white-space: nowrap;
-      margin-left: 1rem;
-    }
-    .project-desc {
-      font-size: 0.87rem;
-      color: var(--text);
-      line-height: 1.75;
-      margin-bottom: 1.2rem;
-      flex: 1;
-    }
-    .project-tech { display: flex; flex-wrap: wrap; gap: 0.4rem; }
-    .tech-tag {
-      font-family: var(--mono);
-      font-size: 0.65rem;
-      color: var(--gold);
-      background: rgba(201,168,76,0.08);
-      border: 1px solid rgba(201,168,76,0.2);
-      border-radius: 2px;
-      padding: 0.25rem 0.6rem;
-    }
-
-    /* COURSES */
-    #courses { background: var(--navy-mid); }
-    .courses-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 1rem;
-    }
-    .course-item {
-      padding: 1rem 1.2rem;
-      border-left: 2px solid var(--border);
-      transition: border-color 0.3s;
-    }
-    .course-item:hover { border-color: var(--gold); }
-    .course-name {
-      font-size: 0.88rem;
-      color: var(--text);
-    }
-
-    /* CONTACT / FOOTER */
-    footer {
-      padding: 4rem;
-      text-align: center;
-      border-top: 1px solid var(--border);
-    }
-    .footer-name {
-      font-family: var(--serif);
-      font-size: 2rem;
-      color: var(--cream);
-      margin-bottom: 0.5rem;
-    }
-    .footer-links {
-      display: flex; justify-content: center; gap: 2rem;
-      margin: 1.5rem 0;
-      flex-wrap: wrap;
-    }
-    .footer-links a {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--text-dim);
-      text-decoration: none;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      transition: color 0.3s;
-    }
-    .footer-links a:hover { color: var(--gold); }
-    .footer-copy {
-      font-family: var(--mono);
-      font-size: 0.65rem;
-      color: var(--text-dim);
-      letter-spacing: 0.1em;
-      margin-top: 1.5rem;
-    }
-
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes fadeIn {
-      from { opacity: 0; }
-      to { opacity: 1; }
-    }
-
     @media (max-width: 768px) {
-      nav { padding: 1rem 1.5rem; }
-      .nav-links { gap: 1.2rem; }
-      section, .hero { padding: 5rem 1.5rem 3rem; }
-      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
-      .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
-      .exp-item::before { display: none; }
+      .hero { padding: 7rem 1.5rem 4rem; }
       .hero-stats { display: none; }
-      footer { padding: 3rem 1.5rem; }
+      .nav-grid { padding: 3rem 1.5rem; }
     }
   </style>
 </head>
 <body>
-
 <nav>
-  <div class="nav-logo">T. Kwarteng</div>
+  <a class="nav-logo" href="index.html">T. Kwarteng</a>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
-    <li><a href="#courses">Courses</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="skills.html">Skills</a></li>
+    <li><a href="experience.html">Experience</a></li>
+    <li><a href="projects.html">Projects</a></li>
+    <li><a href="courses.html">Courses</a></li>
   </ul>
 </nav>
 
 <section class="hero">
-  <div class="hero-inner">
+  <div>
     <p class="hero-tag">Computer Science — AI/ML Specialization</p>
     <h1 class="hero-name">Tracey Osei<br><span>Kwarteng</span></h1>
-    <p class="hero-title">Dakota State University &nbsp;·&nbsp; Class of 2027</p>
-    <p class="hero-desc">
-      Computer Science student specializing in AI/ML systems with strong foundations in data structures, algorithms, and systems design. Passionate about distributed systems, cloud-native development, and writing production-quality code.
-    </p>
+    <p class="hero-subtitle">Dakota State University &nbsp;·&nbsp; Class of 2027</p>
+    <p class="hero-desc">Computer Science student specializing in AI/ML systems with strong foundations in data structures, algorithms, and systems design. Passionate about distributed systems, cloud-native development, and writing production-quality code.</p>
     <div class="hero-cta">
       <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu" class="btn btn-gold">Get In Touch</a>
-      <a href="#projects" class="btn btn-outline">View Projects</a>
+      <a href="projects.html" class="btn btn-outline">View Projects</a>
     </div>
   </div>
   <div class="hero-stats">
-    <div class="stat">
+    <div>
       <div class="stat-num">3.88</div>
       <div class="stat-label">GPA</div>
     </div>
-    <div class="stat">
+    <div>
       <div class="stat-num">50K+</div>
       <div class="stat-label">Records Processed</div>
     </div>
-    <div class="stat">
+    <div>
       <div class="stat-num">89%</div>
       <div class="stat-label">Model Accuracy</div>
     </div>
   </div>
 </section>
 
-<section id="about">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-num">01</span>
-      <h2 class="section-title">About Me</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="about-grid">
-      <div class="about-text">
-        <p>I'm a junior Computer Science student at Dakota State University, specializing in <strong>AI/ML systems</strong> with a minor in Finance Technology. My work sits at the intersection of machine learning, systems design, and scalable software engineering.</p>
-        <p>Currently, I'm conducting undergraduate research building <strong>ML pipelines for smart grid cybersecurity</strong> — processing 50,000+ records to detect anomalies with 89% accuracy using SVM and QSVM models. I was selected for the competitive Student Research Initiative (SRI) grant to advance this work.</p>
-        <p>Outside of research, I serve as a <strong>Resident Assistant</strong>, leading operations for 40+ residents and organizing 35+ programs — sharpening my leadership, communication, and problem-solving skills alongside my technical work.</p>
-      </div>
-      <div class="about-details">
-        <div class="detail-row">
-          <span class="detail-key">Location</span>
-          <span class="detail-val">Madison, SD</span>
-        </div>
-        <div class="detail-row">
-          <span class="detail-key">Degree</span>
-          <span class="detail-val">BS Computer Science (AI/ML)</span>
-        </div>
-        <div class="detail-row">
-          <span class="detail-key">Minor</span>
-          <span class="detail-val">Finance Technology</span>
-        </div>
-        <div class="detail-row">
-          <span class="detail-key">GPA</span>
-          <span class="detail-val">3.88</span>
-        </div>
-        <div class="detail-row">
-          <span class="detail-key">Grad</span>
-          <span class="detail-val">May 2027</span>
-        </div>
-        <div class="detail-row">
-          <span class="detail-key">Email</span>
-          <span class="detail-val">Tracey.Kwarteng@trojans.dsu.edu</span>
-        </div>
-        <div class="detail-row">
-          <span class="detail-key">GitHub</span>
-          <span class="detail-val">Tracey-Kwarteng</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="skills">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-num">02</span>
-      <h2 class="section-title">Technical Skills</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="skills-grid">
-      <div class="skill-card">
-        <div class="skill-card-title">Languages</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Python</span>
-          <span class="skill-tag">C++</span>
-          <span class="skill-tag">C#</span>
-          <span class="skill-tag">JavaScript</span>
-          <span class="skill-tag">CSS</span>
-          <span class="skill-tag">MATLAB</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-title">Machine Learning & Data</div>
-        <div class="skill-tags">
-          <span class="skill-tag">SVM</span>
-          <span class="skill-tag">QSVM</span>
-          <span class="skill-tag">Feature Engineering</span>
-          <span class="skill-tag">Model Validation</span>
-          <span class="skill-tag">NumPy</span>
-          <span class="skill-tag">pandas</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-title">CS Fundamentals</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Data Structures</span>
-          <span class="skill-tag">Algorithms</span>
-          <span class="skill-tag">OOP</span>
-          <span class="skill-tag">Systems Design</span>
-          <span class="skill-tag">Complexity Analysis</span>
-        </div>
-      </div>
-      <div class="skill-card">
-        <div class="skill-card-title">Engineering Tools</div>
-        <div class="skill-tags">
-          <span class="skill-tag">Git</span>
-          <span class="skill-tag">Version Control</span>
-          <span class="skill-tag">Debugging</span>
-          <span class="skill-tag">FFT</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="experience">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-num">03</span>
-      <h2 class="section-title">Experience</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="exp-list">
-      <div class="exp-item">
-        <div class="exp-date">Aug 2025 — Present</div>
-        <div>
-          <div class="exp-role">Undergraduate Student Researcher</div>
-          <div class="exp-org">Dakota State University</div>
-          <ul class="exp-bullets">
-            <li>Architected and deployed scalable ML pipelines in Python to process and classify 50,000+ smart grid activity records, improving experimental throughput by 40%</li>
-            <li>Engineered feature extraction and preprocessing modules reducing data preparation time by 35%</li>
-            <li>Implemented and benchmarked SVM and QSVM classification models achieving 89% detection accuracy</li>
-            <li>Selected for competitive Student Research Initiative (SRI) grant funding</li>
-          </ul>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-date">Aug 2024 — Present</div>
-        <div>
-          <div class="exp-role">Resident Assistant</div>
-          <div class="exp-org">Dakota State University</div>
-          <ul class="exp-bullets">
-            <li>Lead operations for residential community supporting 40+ residents in a policy-compliant environment</li>
-            <li>Coordinate 35+ organized programs managing logistics, risk mitigation, and stakeholder communication</li>
-            <li>Resolve conflicts efficiently under time constraints, demonstrating leadership and systems-level problem solving</li>
-          </ul>
-        </div>
-      </div>
-      <div class="exp-item">
-        <div class="exp-date">Sep 2025 — Present</div>
-        <div>
-          <div class="exp-role">Student Representative — AI Club</div>
-          <div class="exp-org">Dakota State University</div>
-          <ul class="exp-bullets">
-            <li>Serve as liaison between students and faculty to improve program engagement</li>
-            <li>Promote applied AI literacy through peer-led technical workshops and collaborative coding sessions</li>
-            <li>Support student engagement in research initiatives and technical competitions</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-num">04</span>
-      <h2 class="section-title">Projects</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="projects-grid">
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-name">Real-Time Pitch Detection System</div>
-          <div class="project-period">Aug '25 – Jan '26</div>
-        </div>
-        <p class="project-desc">Designed and implemented a real-time signal-processing pipeline using Fast Fourier Transform (FFT). Reduced processing latency by ~30% through algorithmic optimization and efficient memory handling. Built modular architecture with an interactive visualization interface.</p>
-        <div class="project-tech">
-          <span class="tech-tag">C++</span>
-          <span class="tech-tag">JavaScript</span>
-          <span class="tech-tag">CSS</span>
-          <span class="tech-tag">FFT</span>
-        </div>
-      </div>
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-name">Maze Game</div>
-          <div class="project-period">Fall 2024</div>
-        </div>
-        <p class="project-desc">Console-based maze game with procedural maze generation using randomized DFS and a BFS-powered hint system. Features a point system, backtrack detection via stack-based history, and a completion timer.</p>
-        <div class="project-tech">
-          <span class="tech-tag">C++</span>
-          <span class="tech-tag">DFS</span>
-          <span class="tech-tag">BFS</span>
-          <span class="tech-tag">Stack</span>
-          <span class="tech-tag">Queue</span>
-        </div>
-      </div>
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-name">Dorm Room Assignment System</div>
-          <div class="project-period">Aug – Dec '24</div>
-        </div>
-        <p class="project-desc">Designed and developed a modular room assignment system using OOP principles and layered architecture. Implemented resident onboarding, assignment optimization logic, and occupancy tracking with a focus on encapsulation and separation of concerns.</p>
-        <div class="project-tech">
-          <span class="tech-tag">C#</span>
-          <span class="tech-tag">OOP</span>
-          <span class="tech-tag">Systems Design</span>
-        </div>
-      </div>
-      <div class="project-card">
-        <div class="project-top">
-          <div class="project-name">Graph Representations</div>
-          <div class="project-period">Fall 2024</div>
-        </div>
-        <p class="project-desc">Implemented adjacency list and adjacency matrix representations of graphs using linked lists. Includes MST algorithms (Prim's and Kruskal's) and shortest path finding with Dijkstra's algorithm.</p>
-        <div class="project-tech">
-          <span class="tech-tag">C++</span>
-          <span class="tech-tag">Dijkstra's</span>
-          <span class="tech-tag">Prim's</span>
-          <span class="tech-tag">Kruskal's</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="courses">
-  <div class="section-inner">
-    <div class="section-header">
-      <span class="section-num">05</span>
-      <h2 class="section-title">Relevant Coursework</h2>
-      <div class="section-line"></div>
-    </div>
-    <div class="courses-grid">
-      <div class="course-item"><div class="course-name">Advanced Data Structures</div></div>
-      <div class="course-item"><div class="course-name">Parallel Computing</div></div>
-      <div class="course-item"><div class="course-name">Software Engineering</div></div>
-      <div class="course-item"><div class="course-name">Software Security</div></div>
-      <div class="course-item"><div class="course-name">Operating Systems</div></div>
-      <div class="course-item"><div class="course-name">Applications of Deep Learning</div></div>
-      <div class="course-item"><div class="course-name">Algorithms & Complexity</div></div>
-      <div class="course-item"><div class="course-name">Systems Design</div></div>
-    </div>
-  </div>
-</section>
+<div class="nav-grid">
+  <a href="about.html" class="nav-card">
+    <div class="nav-card-num">01</div>
+    <div class="nav-card-title">About</div>
+    <div class="nav-card-desc">Background, education, and what drives me</div>
+  </a>
+  <a href="skills.html" class="nav-card">
+    <div class="nav-card-num">02</div>
+    <div class="nav-card-title">Skills</div>
+    <div class="nav-card-desc">Languages, tools, and technical expertise</div>
+  </a>
+  <a href="experience.html" class="nav-card">
+    <div class="nav-card-num">03</div>
+    <div class="nav-card-title">Experience</div>
+    <div class="nav-card-desc">Research, leadership, and professional roles</div>
+  </a>
+  <a href="projects.html" class="nav-card">
+    <div class="nav-card-num">04</div>
+    <div class="nav-card-title">Projects</div>
+    <div class="nav-card-desc">Technical builds and software engineering work</div>
+  </a>
+  <a href="courses.html" class="nav-card">
+    <div class="nav-card-num">05</div>
+    <div class="nav-card-title">Courses</div>
+    <div class="nav-card-desc">Relevant coursework from DSU</div>
+  </a>
+</div>
 
 <footer>
-  <div class="footer-name">Tracey Osei Kwarteng</div>
-  <p style="font-family: var(--mono); font-size: 0.72rem; color: var(--text-dim);">Computer Science · AI/ML · Dakota State University</p>
   <div class="footer-links">
     <a href="mailto:Tracey.Kwarteng@trojans.dsu.edu">Email</a>
     <a href="https://linkedin.com/in/tracey-kwarteng" target="_blank">LinkedIn</a>
@@ -729,6 +174,6 @@
   </div>
   <p class="footer-copy">© 2026 Tracey Osei Kwarteng</p>
 </footer>
-
+<script src="script.js"></script>
 </body>
 </html>
